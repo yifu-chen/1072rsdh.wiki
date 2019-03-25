@@ -7,7 +7,7 @@
  公告 | 內容 |
 ------ | ---- |
  3/26預備資料 | 請同學準備圖片 |
- 3/19作業 | 標記練習：請見[共用筆記](https://etherpad.net/p/fjudigitaltextanalysis2019)(https://etherpad.net/p/fjudigitaltextanalysis2019)
+ 3/19作業 | 標記練習：請見[共用筆記](https://etherpad.net/p/fjudigitaltextanalysis2019)
 
 日期 | 主題 |
 ---- | ---------------- |
