@@ -1,7 +1,7 @@
 ## 1072輔大宗教-數位文本分析與數位人文
 
 
-[首頁](intro.md) | [課程介紹](intro.md) | [學習資源、工具連結](intro.md) | [共用雲端](https://bit.ly/1072rsdh) | [共用筆記](https://etherpad.net/p/fjudigitaltextanalysis2019)
+[首頁](intro.md) | [課程介紹](intro.md) | [學習資源、工具連結](link.md) | [共用雲端](https://bit.ly/1072rsdh) | [共用筆記](https://etherpad.net/p/fjudigitaltextanalysis2019)
 
 
  公告 | 內容 |
