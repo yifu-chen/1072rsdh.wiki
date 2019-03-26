@@ -5,3 +5,4 @@
 | AntCount | http://antcount.sourceforge.net/ |
 | 台大數位人文課程 | http://dh.lis.ntu.edu.tw/resource.html |
 | docusky教學 | https://docusky.org.tw/DocuSky/ds-12.resources.html |
+| Notepad++ 程式碼編輯器 | https://notepad-plus-plus.org/zh/ |
